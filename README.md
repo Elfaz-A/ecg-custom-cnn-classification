@@ -9,10 +9,10 @@ Dataset Structure
 
 The dataset should be organized as follows:
 
-ECG Dataset/
-│── Abnormal Heartbeat/
-│── History of MI/
-│── Normal Person/
+ECG Dataset
+- Abnormal Heartbeat
+- History of MI
+- Normal Person
 
 
 Each folder contains grayscale ECG images resized to 128×128 pixels.
@@ -75,4 +75,4 @@ How to Run
 python ecg_custom_cnn.py
 
 
-Author: 
+Authors: Elfaz. A, Samuel. N & Zemen. Y
